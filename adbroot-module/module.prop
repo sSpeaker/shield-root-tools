@@ -1,0 +1,6 @@
+id=adbroot
+name=ADB root grant
+version=1
+versionCode=1
+author=local
+description=One-shot: allows root for the adb shell (uid 2000) and removes itself.

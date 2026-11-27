@@ -1,0 +1,6 @@
+ui_print "- Allowing root for apps and ADB"
+magisk --sqlite "REPLACE INTO settings (key,value) VALUES('root_access',3)"
+ui_print "- Granting root to adb shell (uid 2000)"
+magisk --sqlite "REPLACE INTO policies (uid,policy,until,logging,notification) VALUES(2000,2,0,1,1)"
+ui_print "- Done. This module removes itself on the next reboot."
+touch "$MODPATH/remove"
